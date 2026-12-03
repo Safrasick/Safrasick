@@ -16,7 +16,7 @@ I am looking for a **working student position (Werkstudent) in data science, dat
 
 ## Skills
 
-**Languages:** Python, SQL, Java, C++, C#
-**Data & ML:** pandas, NumPy, scikit-learn, PyTorch, TensorFlow, OpenCV, Matplotlib, Plotly
-**Tools:** Git, Linux, Jupyter, SQLite, Excel, Power BI (basics)
-**Math:** statistics, probability, linear algebra, analysis
+- **Languages:** Python, SQL, Java, C++, C#
+- **Data & ML:** pandas, NumPy, scikit-learn, PyTorch, TensorFlow, OpenCV, Matplotlib, Plotly
+- **Tools:** Git, Linux, Jupyter, SQLite, Excel, Power BI (basics)
+- **Math:** statistics, probability, linear algebra, analysis
